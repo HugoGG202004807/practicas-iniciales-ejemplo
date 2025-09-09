@@ -1,0 +1,45 @@
+- Usuarios
+
+POST /usuarios   :  Registrar usuario (crear cuenta).
+
+POST /login    :  Iniciar sesión (validar correo/registro + contraseña ).
+
+GET /usuarios/:id    :   Ver perfil de un usuario.
+
+PUT /usuarios/:id     :  Actualizar perfil (excepto el registro académico).
+
+POST /usuarios/recuperar  :   Recuperar contraseña (validando registro_academico y correo).
+
+- Profesores
+
+GET /profesores : Listar todos los profesores.
+
+GET /profesores/:id : Obtener un profesor por ID.
+
+GET /profesores/:id/cursos : Cursos impartidos por un profesor.
+
+- Publicaciones
+
+POST /publicaciones : Crear publicación (usuario logeado escribe sobre un curso o profesor).
+
+GET /publicaciones : Listar publicaciones (ordenadas por fecha descendente).
+
+GET /publicaciones/curso/:id_curso : Publicaciones de un curso específico.
+
+GET /publicaciones/profesor/:id_profesor : Publicaciones sobre un profesor.
+
+GET /publicaciones/usuario/:id_usuario : Publicaciones hechas por un usuario.
+
+- Comentarios
+
+POST /comentarios : Crear un comentario en una publicación.
+
+GET /comentarios/publicacion/:id_publicacion : Ver comentarios de una publicación.
+
+- Cursos aprobados
+
+POST /usuarios/:id/cursos_aprobados : Agregar curso aprobado a un usuario.
+
+GET /usuarios/:id/cursos_aprobados : Ver cursos aprobados de un usuario.
+
+DELETE /usuarios/:id/cursos_aprobados/:id_curso : Quitar un curso aprobado de un usuario.

@@ -1,0 +1,91 @@
+#,Nombre de Curso,Apellidos,Nombres
+1,Análisis y Diseño de Sistemas 1,GUEVARA ORELLANA, WILLIAM SAMUEL
+2,Análisis y Diseño de Sistemas 1,RODAS ROBLEDO, EDGAR FRANCISCO
+3,Análisis y Diseño de Sistemas 2,ROJAS MORALES, CLAUDIA LICETH
+4,Análisis y Diseño de Sistemas 2,ALDANA LARRAZABAL, MIRNA IVONNE
+5,Arquitectura de Computadoras y Ensambladores 1,ESCOBAR LEIVA, OTTO RENE
+6,Arquitectura de Computadoras y Ensambladores 1,ESCOBAR LEIVA, OTTO RENE
+7,Arquitectura de Computadoras y Ensambladores 2,DÍAZ LÓPEZ, GABRIEL ALEJANDRO
+8,Arquitectura de Computadoras y Ensambladores 2,DÍAZ LÓPEZ, GABRIEL ALEJANDRO
+9,Arquitectura de Computadoras y Ensambladores 2,RAMIREZ RAMIREZ, JURGEN ANDONI
+10,Arquitectura de Computadoras y Ensambladores 2,RAMIREZ RAMIREZ, JURGEN ANDONI
+11,Bases de Datos 1,ESPINO BARRIOS, LUIS FERNANDO
+12,Bases de Datos 1,LONGO MORALES, ALVARO GIOVANNI
+13,Bases de Datos 2,RODRIGUEZ ACOSTA, OTTO AMILCAR
+14,Bases de Datos 2,ARIAS, LUIS ALBERTO
+15,Economía,RALDA RECINOS, ILEANA GUISELA
+16,Economía,MORALES RUIZ, EVELYN CAROLINA
+17,Estructura de Datos,ORNELIS HOIL, EDGAR RENE
+18,Estructura de Datos,HERNANDEZ GARCIA, ALVARO OBRAYAN
+19,Estructura de Datos,ESPINO BARRIOS, LUIS FERNANDO
+21,Gerenciales 2,VETTORAZZI ESPANA, LUIS ALBERTO
+22,Inteligencia Artificial 1,ESPINO BARRIOS, LUIS FERNANDO
+23,Introducción a la Programación y Computación 1,ORELLANA LOPEZ , MARLON FRANCISCO
+24,Introducción a la Programación y Computación 1,ESCOBAR ARGUETA, WILLIAM ESTUARDO
+25,Introducción a la Programación y Computación 1,VELASQUEZ OLIVA, MOISES EDUARDO
+26,Introducción a la Programación y Computación 1,VELIZ LINARES, HERMAN IGOR
+27,Introducción a la Programación y Computación 1,CALDERON MENDEZ, NEFTALI DE JESUS
+28,Introducción a la Programación y Computación 1,ESCOBAR ARGUETA, WILLIAM ESTUARDO
+29,Introducción a la Programación y Computación 1,RODAS ROBLEDO, EDGAR FRANCISCO
+30,Introducción a la Programación y Computación 2,PÉREZ TÜRK, MARLON ANTONIO
+31,Introducción a la Programación y Computación 2,ROJAS MORALES, CLAUDIA LICETH
+32,Introducción a la Programación y Computación 2,RUIZ JUAREZ, JOSE MANUEL
+33,Introducción a la Programación y Computación 2,BARRIOS, STANLY
+34,Introducción a la Programación y Computación 2,ZAPETA GÓMEZ, EDWIN ESTUARDO
+35,Introducción a la Programación y Computación 2,PAZ GONZÁLEZ, FERNANDO JOSÉ
+36,Lenguajes Formales y de Programación,RODRIGUEZ ACOSTA, OTTO AMILCAR
+37,Lenguajes Formales y de Programación,CAMPOS DE LÓPEZ, DAMARIS
+38,Lenguajes Formales y de Programación,Morales, David Estuardo
+39,Lenguajes Formales y de Programación,AGUIRRE ORDONEZ, ZULMA KARINA
+40,Lógica de Sistemas,TALA AYERDI, VIRGINIA VICTORIA
+41,Lógica de Sistemas,AVILA PESQUERA DE MEDINILLA, FLORIZA FELIPA
+42,Lógica de Sistemas,AVILA PESQUERA DE MEDINILLA, FLORIZA FELIPA
+43,Manejo e Implementación de Archivos,DIAZ ARDAVIN , JUAN ALVARO
+44,Manejo e Implementación de Archivos,ESCOBAR ARGUETA, WILLIAM ESTUARDO
+45,Manejo e Implementación de Archivos,PAZ CAMPOS, OSCAR ALEJANDRO
+46,Manejo e Implementación de Archivos,RAMIREZ RAMIREZ, JURGEN ANDONI
+47,Modelación y Simulación 1,FERNANDEZ CACERES, CESAR AUGUSTO
+48,Modelación y Simulación 2,CANCINOS RENDON, MIGUEL ANGEL
+49,Modelación y Simulación 2,FERNANDEZ CACERES, CESAR AUGUSTO
+50,Organización Computacional,ESCOBAR LEIVA, OTTO RENE
+51,Organización Computacional,ESCOBAR LEIVA, OTTO RENE
+52,Organización Computacional,ESCOBAR LEIVA, OTTO RENE
+53,Organización Computacional,ESCOBAR LEIVA, OTTO RENE
+54,Organización Computacional,PAZ GONZÁLEZ, FERNANDO JOSÉ
+55,Organización Computacional,PAZ GONZÁLEZ, FERNANDO JOSÉ
+56,Organización de Lenguajes y Compiladores 2,LOPEZ LOPEZ, BAYRON WOSVELY
+57,Organización de Lenguajes y Compiladores 2,SABAN RAXON, EDGAR RUBEN
+58,Organización de Lenguajes y Compiladores 2,ESPINO BARRIOS, LUIS FERNANDO
+59,Organización Lenguajes y Compiladores 1,CASTILLO REYNA , MANUEL HAROLDO
+60,Organización Lenguajes y Compiladores 1,Lajpop Ajpacajá, Kevin Adiel
+61,Organización Lenguajes y Compiladores 1,BAUTISTA FUENTES, MARIO JOSE
+62,Programación Comercial 1,MENENDEZ PEREZ, GUIPPSY JEANNIRA
+63,Programación Comercial 1,RAMIREZ RAMIREZ, JURGEN ANDONI
+64,Programación Comercial 1,VELIZ LINARES, HERMAN IGOR
+65,Programación Comercial 1,ESCOBAR ARGUETA, WILLIAM ESTUARDO
+66,Programación de Computadoras 1 090,VELIZ LINARES, HERMAN IGOR
+67,Programación de Computadoras 1 090,ESCOBAR ARGUETA, WILLIAM ESTUARDO
+68,Programación de Computadoras 1 090,RAMIREZ RAMIREZ, JURGEN ANDONI
+69,Programación de Computadoras 2,VELIZ LINARES, HERMAN IGOR
+70,Programación de Computadoras 2,VELIZ LINARES, HERMAN IGOR
+71,Programación de Computadoras 2,SILVA DE LOS ANGELES, JOSE ANIBAL
+72,Programación de Computadoras 2 092,ESCOBAR ARGUETA, WILLIAM ESTUARDO
+73,Redes de Computadoras 1,ESPINO BARRIOS, LUIS FERNANDO
+74,Redes de Computadoras 1,ESPINO BARRIOS, LUIS FERNANDO
+75,Redes de Computadoras 1,HERNANDEZ RAMIREZ, PEDRO PABLO
+76,Redes de Computadoras 1,HERNANDEZ RAMIREZ, PEDRO PABLO
+77,Redes de Computadoras 2,MORATAYA, ALLAN ALBERTO
+78,Redes de Computadoras 2,MORATAYA, ALLAN ALBERTO
+79,Seminario de Sistemas 1,LOPEZ FERNANDEZ, MANUEL FERNANDO
+80,Seminario de Sistemas 1,LOPEZ FERNANDEZ, MANUEL FERNANDO
+81,Seminario de Sistemas 2,VETTORAZZI ESPANA, LUIS ALBERTO
+82,Sistemas Operativos 1,MENDEZ AGUILAR, SERGIO ARNALDO
+83,Sistemas Operativos 1,MENDEZ AGUILAR, SERGIO ARNALDO
+84,Sistemas Operativos 2,ORNELIS HOIL, EDGAR RENE
+85,Sistemas Operativos 2,ORNELIS HOIL, EDGAR RENE
+86,Sistemas Organizaciones y Gerenciales 1,PAZ GONZÁLEZ, FERNANDO JOSÉ
+87,Sistemas Organizaciones y Gerenciales 1,ZAPETA GÓMEZ, EDWIN ESTUARDO
+88,Software Avanzado,MEDINILLA RODRIGUEZ, EVEREST DARWIN
+89,Software Avanzado,Aldana Prillwitz, Marco Tulio
+90,Teoria de Sistemas 1,ALVAREZ MEJIA, JORGE LUIS
+91,Teoria de Sistemas 2,ALVAREZ MEJIA, JORGE LUIS

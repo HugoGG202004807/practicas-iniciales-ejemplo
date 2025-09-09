@@ -1,0 +1,20 @@
+mkdir backend
+cd backend
+npm init -y
+
+npm i
+
+npm install express mysql2 cors dotenv bcrypt
+
+
+// desarrollo con autoreload
+npm install --save-dev nodemon
+
+
+
+// Configuración básica de package.json
+
+"scripts": {
+  "start": "node index.js",
+  "dev": "nodemon index.js"
+}
